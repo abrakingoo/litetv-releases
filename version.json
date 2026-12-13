@@ -1,5 +1,14 @@
 {
-  "versionCode": 77,
-  "versionName": "2.66",
-  "apkUrl": "https://github.com/abrakingoo/litetv-releases/releases/download/v2.66/LiteTV-2.66.apk"
+  "versionCode": 79,
+  "versionName": "2.68",
+  "apkUrl": "https://github.com/abrakingoo/litetv-releases/releases/download/v2.68/LiteTV-2.68.apk",
+  "sha256": "eb668985f5c622d6a64db303255990df5bb61ac595a79a0f827b6501a5a4ad1b",
+  "changelog": [
+    "Updates now download and install by themselves",
+    "New server with multiple audio languages; the Audio panel shows which languages each title has",
+    "New Home rows: In Cinemas, Top Rated Series, K-Drama, Anime and Nollywood, plus a Streaming Services strip",
+    "Sports: new PPV.st and DaddyLive sources, and a Live Channels section",
+    "Live sports start faster and buffer less",
+    "Fixes for broken servers can now reach you without an app update"
+  ]
 }
