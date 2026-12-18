@@ -1,13 +1,12 @@
 {
-  "versionCode": 81,
-  "versionName": "2.70",
-  "apkUrl": "https://github.com/abrakingoo/litetv-releases/releases/download/v2.70/LiteTV-2.70.apk",
-  "sha256": "347934c66fff42e2a4d65c8c887b597680d6f026a354d6c24428256287d8c131",
+  "versionCode": 82,
+  "versionName": "2.71",
+  "apkUrl": "https://github.com/abrakingoo/litetv-releases/releases/download/v2.71/LiteTV-2.71.apk",
+  "sha256": "739bb3fc10a9cbb16fce5856c9fd23978a479b9c46ea98197db8e989c423afdb",
   "changelog": [
-    "On phones: download a whole season at once",
-    "Choose the audio language of a download",
-    "Downloads can wait for Wi-Fi, and retry by themselves when the connection drops",
-    "Your downloads now have their own row on Home",
-    "Select several downloads and delete them together"
+    "Stream pages with untrusted certificates are now refused",
+    "Before signing a TV in from a phone, you see which device is asking",
+    "Changing the recovery email now asks for your password",
+    "Updates and sports settings are checked to be genuine before use"
   ]
 }
