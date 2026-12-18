@@ -1,16 +1,13 @@
 {
-  "versionCode": 80,
-  "versionName": "2.69",
-  "apkUrl": "https://github.com/abrakingoo/litetv-releases/releases/download/v2.69/LiteTV-2.69.apk",
-  "sha256": "7f92567921c542a69f9f735579cea4e4c48ddbeb5fb69ac13d747c9209576124",
+  "versionCode": 81,
+  "versionName": "2.70",
+  "apkUrl": "https://github.com/abrakingoo/litetv-releases/releases/download/v2.70/LiteTV-2.70.apk",
+  "sha256": "347934c66fff42e2a4d65c8c887b597680d6f026a354d6c24428256287d8c131",
   "changelog": [
-    "Optional LiteTV account: keep your watch progress, favourites, playlists and settings in step across devices, and sign in on the TV from your phone",
-    "New Top 10 Films and Top 10 Series rows, with portrait posters in the Movies and Series rows",
-    "Slow network mode keeps browsing and playback usable on weak connections",
-    "On phones: download films and episodes in the quality you choose, with subtitles, to watch offline",
-    "Mark as unwatched",
-    "Updates now show their download and install progress",
-    "Faster start-up and smoother scrolling on Home",
-    "Titles watched on servers that were removed come back to Continue Watching"
+    "On phones: download a whole season at once",
+    "Choose the audio language of a download",
+    "Downloads can wait for Wi-Fi, and retry by themselves when the connection drops",
+    "Your downloads now have their own row on Home",
+    "Select several downloads and delete them together"
   ]
 }
