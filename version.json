@@ -1,12 +1,14 @@
 {
-  "versionCode": 82,
-  "versionName": "2.71",
-  "apkUrl": "https://github.com/abrakingoo/litetv-releases/releases/download/v2.71/LiteTV-2.71.apk",
-  "sha256": "739bb3fc10a9cbb16fce5856c9fd23978a479b9c46ea98197db8e989c423afdb",
+  "versionCode": 83,
+  "versionName": "2.72",
+  "apkUrl": "https://github.com/abrakingoo/litetv-releases/releases/download/v2.72/LiteTV-2.72.apk",
+  "sha256": "b8cf9a5e18112db4a950959ae1d5012f8f22205b047714e22ddfa9bb09f956fb",
   "changelog": [
-    "Stream pages with untrusted certificates are now refused",
-    "Before signing a TV in from a phone, you see which device is asking",
-    "Changing the recovery email now asks for your password",
-    "Updates and sports settings are checked to be genuine before use"
+    "Films and episodes start much faster: LiteTV gets the stream ready while you read the title's page",
+    "The next episode is ready before the credits end and starts without leaving the player",
+    "Fewer stalls: steadier picture quality, and more of the film fetched ahead",
+    "Choose subtitle colour, size and background in the player; your choice follows your account",
+    "Next-episode countdown is now 10 seconds",
+    "Sports: matches start faster, and Sportsurge matches are back"
   ]
 }
