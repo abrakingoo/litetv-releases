@@ -1,14 +1,15 @@
 {
-  "versionCode": 83,
-  "versionName": "2.72",
-  "apkUrl": "https://github.com/abrakingoo/litetv-releases/releases/download/v2.72/LiteTV-2.72.apk",
-  "sha256": "b8cf9a5e18112db4a950959ae1d5012f8f22205b047714e22ddfa9bb09f956fb",
+  "versionCode": 84,
+  "versionName": "2.73",
+  "apkUrl": "https://github.com/abrakingoo/litetv-releases/releases/download/v2.73/LiteTV-2.73.apk",
+  "sha256": "af2374c2f2e8e5e08ba333d3b2e7418a906b778035f880449ca0592f53a300f1",
   "changelog": [
-    "Films and episodes start much faster: LiteTV gets the stream ready while you read the title's page",
-    "The next episode is ready before the credits end and starts without leaving the player",
-    "Fewer stalls: steadier picture quality, and more of the film fetched ahead",
-    "Choose subtitle colour, size and background in the player; your choice follows your account",
-    "Next-episode countdown is now 10 seconds",
-    "Sports: matches start faster, and Sportsurge matches are back"
+    "A fresh new look: restyled Home, top bar and details pages, with Account and Settings on their own icons",
+    "Films and episodes start faster, and details pages and the Home banner load quicker",
+    "Sports: steadier live streams, faster starts and smoother server switches",
+    "Sports: see each server's picture quality and stay on the one you choose",
+    "Sports: team logos, and live matches grouped by sport",
+    "\"More like this\" now has See all",
+    "Security improvements"
   ]
 }
