@@ -1,15 +1,14 @@
 {
-  "versionCode": 84,
-  "versionName": "2.73",
-  "apkUrl": "https://github.com/abrakingoo/litetv-releases/releases/download/v2.73/LiteTV-2.73.apk",
-  "sha256": "af2374c2f2e8e5e08ba333d3b2e7418a906b778035f880449ca0592f53a300f1",
+  "versionCode": 85,
+  "versionName": "2.74",
+  "apkUrl": "https://github.com/abrakingoo/litetv-releases/releases/download/v2.74/LiteTV-2.74.apk",
+  "sha256": "b3e9d1cacf1dff5ed1910cc641d14e6925be05c27e2c3ff4d2bdaef44de1e81e",
   "changelog": [
-    "A fresh new look: restyled Home, top bar and details pages, with Account and Settings on their own icons",
-    "Films and episodes start faster, and details pages and the Home banner load quicker",
-    "Sports: steadier live streams, faster starts and smoother server switches",
-    "Sports: see each server's picture quality and stay on the one you choose",
-    "Sports: team logos, and live matches grouped by sport",
-    "\"More like this\" now has See all",
-    "Security improvements"
+    "TV: a calmer Home with a Live now row for matches on right now",
+    "TV: bigger, easier-to-read text and details pages sized for the sofa",
+    "TV: YouTube, Sports and Live TV open when you press OK, so moving along the top bar no longer opens them",
+    "TV: tidier layout that looks the same on every TV and box, and works at larger text sizes",
+    "Phone: refreshed Home, Browse, details pages and search with recent and trending suggestions",
+    "Fixed: the app could close when going back from Sports"
   ]
 }
