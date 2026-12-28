@@ -1,14 +1,16 @@
 {
-  "versionCode": 85,
-  "versionName": "2.74",
-  "apkUrl": "https://github.com/abrakingoo/litetv-releases/releases/download/v2.74/LiteTV-2.74.apk",
-  "sha256": "b3e9d1cacf1dff5ed1910cc641d14e6925be05c27e2c3ff4d2bdaef44de1e81e",
+  "versionCode": 86,
+  "versionName": "2.75",
+  "apkUrl": "https://github.com/abrakingoo/litetv-releases/releases/download/v2.75/LiteTV-2.75.apk",
+  "sha256": "b4f5ebdfa924413cca5c012a307cea81ba5cb32e91e5472033c16a65238ce07d",
   "changelog": [
-    "TV: a calmer Home with a Live now row for matches on right now",
-    "TV: bigger, easier-to-read text and details pages sized for the sofa",
-    "TV: YouTube, Sports and Live TV open when you press OK, so moving along the top bar no longer opens them",
-    "TV: tidier layout that looks the same on every TV and box, and works at larger text sizes",
-    "Phone: refreshed Home, Browse, details pages and search with recent and trending suggestions",
-    "Fixed: the app could close when going back from Sports"
+    "Afterglow: a new look for TV, tablet and phone, with a new start-up animation",
+    "Live TV opens in a second or two instead of up to 20",
+    "Search no longer freezes as you type, and finds titles despite typos or with the year",
+    "Subtitles re-time themselves to the audio",
+    "Trailers start at once under LiteTV's own controls and play to the end",
+    "Next episode: 15-second countdown, card on the right, and a way back",
+    "Sports: far fewer stalls and frozen pictures, faster server changes, and PPV.st and LiveTV are the default sources",
+    "Top 10 page on TV, and a Servers button on Sports"
   ]
 }
