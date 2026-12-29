@@ -1,16 +1,9 @@
 {
-  "versionCode": 86,
-  "versionName": "2.75",
-  "apkUrl": "https://github.com/abrakingoo/litetv-releases/releases/download/v2.75/LiteTV-2.75.apk",
-  "sha256": "b4f5ebdfa924413cca5c012a307cea81ba5cb32e91e5472033c16a65238ce07d",
+  "versionCode": 87,
+  "versionName": "2.76",
+  "apkUrl": "https://github.com/abrakingoo/litetv-releases/releases/download/v2.76/LiteTV-2.76.apk",
+  "sha256": "cc348b22c0ef3fc08826f1f55da2b89807a10e3ec340d870af3fd2ac14945d01",
   "changelog": [
-    "Afterglow: a new look for TV, tablet and phone, with a new start-up animation",
-    "Live TV opens in a second or two instead of up to 20",
-    "Search no longer freezes as you type, and finds titles despite typos or with the year",
-    "Subtitles re-time themselves to the audio",
-    "Trailers start at once under LiteTV's own controls and play to the end",
-    "Next episode: 15-second countdown, card on the right, and a way back",
-    "Sports: far fewer stalls and frozen pictures, faster server changes, and PPV.st and LiveTV are the default sources",
-    "Top 10 page on TV, and a Servers button on Sports"
+    "Movies & TV: a new server, tried early, that starts most titles within a few seconds"
   ]
 }
