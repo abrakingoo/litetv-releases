@@ -1,9 +1,13 @@
 {
-  "versionCode": 87,
-  "versionName": "2.76",
-  "apkUrl": "https://github.com/abrakingoo/litetv-releases/releases/download/v2.76/LiteTV-2.76.apk",
-  "sha256": "cc348b22c0ef3fc08826f1f55da2b89807a10e3ec340d870af3fd2ac14945d01",
+  "versionCode": 88,
+  "versionName": "2.77",
+  "apkUrl": "https://github.com/abrakingoo/litetv-releases/releases/download/v2.77/LiteTV-2.77.apk",
+  "sha256": "0d3b53ec67a0d3f2eeff298389ea3c12d0d1b8b6e71df6614f04e5ee8cc0d00e",
   "changelog": [
-    "Movies & TV: a new server, tried early, that starts most titles within a few seconds"
+    "Browse while you watch: episodes, recommendations and search without leaving the player",
+    "Each episode shows whether you have watched it, and recommendations include the rest of the franchise",
+    "Film cards show rating and genre; number keys jump straight to a season",
+    "More films in other languages and dubbed versions, found sooner",
+    "Fewer false stalls during playback"
   ]
 }
