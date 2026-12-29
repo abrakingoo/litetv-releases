@@ -1,13 +1,10 @@
 {
-  "versionCode": 88,
-  "versionName": "2.77",
-  "apkUrl": "https://github.com/abrakingoo/litetv-releases/releases/download/v2.77/LiteTV-2.77.apk",
-  "sha256": "0d3b53ec67a0d3f2eeff298389ea3c12d0d1b8b6e71df6614f04e5ee8cc0d00e",
+  "versionCode": 89,
+  "versionName": "2.78",
+  "apkUrl": "https://github.com/abrakingoo/litetv-releases/releases/download/v2.78/LiteTV-2.78.apk",
+  "sha256": "942ae31505748dd14ad53546ecb59d41bfb39e243bb45b9d9405b6a13a5d7800",
   "changelog": [
-    "Browse while you watch: episodes, recommendations and search without leaving the player",
-    "Each episode shows whether you have watched it, and recommendations include the rest of the franchise",
-    "Film cards show rating and genre; number keys jump straight to a season",
-    "More films in other languages and dubbed versions, found sooner",
-    "Fewer false stalls during playback"
+    "Browse while you watch: the highlighted film or episode is easier to see",
+    "Browse while you watch: the browser no longer closes while you are scrolling or touching it"
   ]
 }
