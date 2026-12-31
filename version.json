@@ -1,16 +1,13 @@
 {
-  "versionCode": 90,
-  "versionName": "2.79",
-  "apkUrl": "https://github.com/abrakingoo/litetv-releases/releases/download/v2.79/LiteTV-2.79.apk",
-  "sha256": "4341987a5d40598bab9f48fa99c51a9b5c543b4fe6cc82311d022d838d2f238a",
+  "versionCode": 91,
+  "versionName": "2.80",
+  "apkUrl": "https://github.com/abrakingoo/litetv-releases/releases/download/v2.80/LiteTV-2.80.apk",
+  "sha256": "a126e598939d0328422527beaf9f3461b518532682aee07a77328b11d9b2bcd4",
   "changelog": [
-    "Smoother moving around with the remote: every press does one thing",
-    "Live streams catch up by themselves and show LIVE when they are",
-    "Sports: new 24/7 channels and a new match source, with channel logos and channel switching in the player",
-    "Sports: matches start sooner and no longer start over when an address expires",
-    "Browse while you watch: the video plays on while the next title loads, and it now works on phones",
-    "Downloads skip dead or slow servers, fetch 6 files at once, and work on tablets",
-    "OK pauses and resumes playback",
-    "Faster start-up"
+    "Movies and series start sooner: a server that sends no video is left in seconds, not a minute",
+    "If a server dies mid-film, the picture carries on from the next one almost at once",
+    "Servers that moved to a new address are followed, so vidnest.fun plays again",
+    "Resumed films pick up a few seconds before where you stopped",
+    "Qualities your device cannot play are left out"
   ]
 }
