@@ -1,10 +1,16 @@
 {
-  "versionCode": 89,
-  "versionName": "2.78",
-  "apkUrl": "https://github.com/abrakingoo/litetv-releases/releases/download/v2.78/LiteTV-2.78.apk",
-  "sha256": "942ae31505748dd14ad53546ecb59d41bfb39e243bb45b9d9405b6a13a5d7800",
+  "versionCode": 90,
+  "versionName": "2.79",
+  "apkUrl": "https://github.com/abrakingoo/litetv-releases/releases/download/v2.79/LiteTV-2.79.apk",
+  "sha256": "4341987a5d40598bab9f48fa99c51a9b5c543b4fe6cc82311d022d838d2f238a",
   "changelog": [
-    "Browse while you watch: the highlighted film or episode is easier to see",
-    "Browse while you watch: the browser no longer closes while you are scrolling or touching it"
+    "Smoother moving around with the remote: every press does one thing",
+    "Live streams catch up by themselves and show LIVE when they are",
+    "Sports: new 24/7 channels and a new match source, with channel logos and channel switching in the player",
+    "Sports: matches start sooner and no longer start over when an address expires",
+    "Browse while you watch: the video plays on while the next title loads, and it now works on phones",
+    "Downloads skip dead or slow servers, fetch 6 files at once, and work on tablets",
+    "OK pauses and resumes playback",
+    "Faster start-up"
   ]
 }
