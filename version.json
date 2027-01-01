@@ -1,13 +1,14 @@
 {
-  "versionCode": 92,
-  "versionName": "2.81",
-  "apkUrl": "https://github.com/abrakingoo/litetv-releases/releases/download/v2.81/LiteTV-2.81.apk",
-  "sha256": "3f646e5cfdea435f341e7e62f6e2b8397c3a16901e8f2fbe9ff34793e6cee6ca",
+  "versionCode": 93,
+  "versionName": "2.82",
+  "apkUrl": "https://github.com/abrakingoo/litetv-releases/releases/download/v2.82/LiteTV-2.82.apk",
+  "sha256": "1baffa4b853a230720278e79d428d82c398e108acb2e500783efd2368690205b",
   "changelog": [
-    "Jumping ahead or back in a film no longer stalls just after landing, and +10 s plays at once",
-    "Films no longer stop about 20 seconds in on slower connections",
-    "Continue watching starts faster and no longer opens an episode you have already watched",
-    "First films start faster, and LiteTV uses less of your device's processor and memory",
-    "A server whose address was taken over by adverts has been removed"
+    "Subtitles are found more often, and LiteTV tells you when the day's subtitle limit is reached",
+    "Home no longer keeps your device busy while a film plays",
+    "Live TV and pictures use less memory and less of your connection",
+    "Closing the small window now stops the player",
+    "Continue watching keeps a title even when its server is gone",
+    "Safer: web pages inside LiteTV can no longer read your device's files"
   ]
 }
