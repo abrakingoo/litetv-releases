@@ -1,13 +1,13 @@
 {
-  "versionCode": 91,
-  "versionName": "2.80",
-  "apkUrl": "https://github.com/abrakingoo/litetv-releases/releases/download/v2.80/LiteTV-2.80.apk",
-  "sha256": "a126e598939d0328422527beaf9f3461b518532682aee07a77328b11d9b2bcd4",
+  "versionCode": 92,
+  "versionName": "2.81",
+  "apkUrl": "https://github.com/abrakingoo/litetv-releases/releases/download/v2.81/LiteTV-2.81.apk",
+  "sha256": "3f646e5cfdea435f341e7e62f6e2b8397c3a16901e8f2fbe9ff34793e6cee6ca",
   "changelog": [
-    "Movies and series start sooner: a server that sends no video is left in seconds, not a minute",
-    "If a server dies mid-film, the picture carries on from the next one almost at once",
-    "Servers that moved to a new address are followed, so vidnest.fun plays again",
-    "Resumed films pick up a few seconds before where you stopped",
-    "Qualities your device cannot play are left out"
+    "Jumping ahead or back in a film no longer stalls just after landing, and +10 s plays at once",
+    "Films no longer stop about 20 seconds in on slower connections",
+    "Continue watching starts faster and no longer opens an episode you have already watched",
+    "First films start faster, and LiteTV uses less of your device's processor and memory",
+    "A server whose address was taken over by adverts has been removed"
   ]
 }
