@@ -1,14 +1,12 @@
 {
-  "versionCode": 93,
-  "versionName": "2.82",
-  "apkUrl": "https://github.com/abrakingoo/litetv-releases/releases/download/v2.82/LiteTV-2.82.apk",
-  "sha256": "1baffa4b853a230720278e79d428d82c398e108acb2e500783efd2368690205b",
+  "versionCode": 94,
+  "versionName": "2.83",
+  "apkUrl": "https://github.com/abrakingoo/litetv-releases/releases/download/v2.83/LiteTV-2.83.apk",
+  "sha256": "9cb98353bb79b1b9b0cb7b28083eb8c0314bcbe3795e069dfe6b7ab4180be254",
   "changelog": [
-    "Subtitles are found more often, and LiteTV tells you when the day's subtitle limit is reached",
-    "Home no longer keeps your device busy while a film plays",
-    "Live TV and pictures use less memory and less of your connection",
-    "Closing the small window now stops the player",
-    "Continue watching keeps a title even when its server is gone",
-    "Safer: web pages inside LiteTV can no longer read your device's files"
+    "Films and series start on the server that plays them best, learned from all viewers",
+    "While you read a title's page, LiteTV checks that its server is fast enough and looks for a better one if not",
+    "Continue watching leaves a server that has just stalled",
+    "Settings says what is shared about servers and titles, and lets you turn it off"
   ]
 }
