@@ -1,12 +1,11 @@
 {
-  "versionCode": 94,
-  "versionName": "2.83",
-  "apkUrl": "https://github.com/abrakingoo/litetv-releases/releases/download/v2.83/LiteTV-2.83.apk",
-  "sha256": "9cb98353bb79b1b9b0cb7b28083eb8c0314bcbe3795e069dfe6b7ab4180be254",
+  "versionCode": 95,
+  "versionName": "2.84",
+  "apkUrl": "https://github.com/abrakingoo/litetv-releases/releases/download/v2.84/LiteTV-2.84.apk",
+  "sha256": "f1c77533a639dc1636ebc02bd9de5fb925d05b162452b5001a51f111e70c5cd1",
   "changelog": [
-    "Films and series start on the server that plays them best, learned from all viewers",
-    "While you read a title's page, LiteTV checks that its server is fast enough and looks for a better one if not",
-    "Continue watching leaves a server that has just stalled",
-    "Settings says what is shared about servers and titles, and lets you turn it off"
+    "LiteTV now introduces itself the first time you open it: films, series, Live TV and sports",
+    "Subtitles line up with the film much sooner, and are never matched to the wrong film",
+    "Films use less of your connection: each part is downloaded once, not several times"
   ]
 }
